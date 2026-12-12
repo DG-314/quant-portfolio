@@ -1,1 +1,1 @@
-This portfolio contains projects related to quant trading and research: trading algorithms, data cleaning and backtesting.
+This portfolio contains projects related to quant research and trading: trading algorithms, ML, data cleaning and backtesting.
