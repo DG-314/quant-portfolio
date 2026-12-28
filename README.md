@@ -1,7 +1,5 @@
 # Quantitative research portfolio
 
-**Dovid Glass** · BSc Mathematics, Imperial College London
-
 I study how mathematical models perform on new observations. These projects cover probability forecasting, order execution in a trading competition and the data checks that come before modelling.
 
 | Project | Research question | Materials |
