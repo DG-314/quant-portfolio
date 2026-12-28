@@ -1,3 +1,5 @@
+[Portfolio](../README.md) / Tempo
+
 # Predicting slow responses in timed mental arithmetic
 
 Does knowing that a sum requires carrying help predict whether someone will take unusually long to answer, even when a model already has the operands?
@@ -36,10 +38,11 @@ The arithmetic logistic model ranked 51 of 146 extreme responses among its 175 h
 Use Python 3.12 from the repository root. The requirements pin the numerical libraries used for the analysis.
 
 ```bash
+cd extreme-response-time-prediction
 python -m pip install -r requirements.txt jupyterlab
 python -m jupyter lab Tempo.ipynb
 ```
 
 Run all cells from a fresh kernel. The notebook checks game separation, feature consistency and prediction alignment. Sections 9–10 contain the main holdout comparison, Sections 11–12 cover diagnostics and Section 13 summarises the findings.
 
-The included CSV retains calendar dates, chronological game numbers, mode, duration, game status, position, arithmetic questions, solution status and timing. Exact timestamps, self-reported context and keystroke histories have been removed. All 19,327 holdout probabilities match the original analysis exactly in the tested environment.
+The included CSV retains calendar dates, chronological game numbers, mode, duration, game status, position, arithmetic questions, solution status and timing. Exact timestamps, self-reported context and keystroke histories have been removed. The reduced dataset reproduced all 19,327 holdout probabilities in the tested environment.
