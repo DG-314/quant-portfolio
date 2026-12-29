@@ -10,7 +10,7 @@ I study how mathematical models perform on new observations. These projects cove
 
 ## Featured study · When does mathematical structure help?
 
-Consider **25 × 40** and **37 × 43**. Their operands are similar in size, but the first calculation offers a shortcut. I tested whether encoding properties such as multiples of ten and carrying requirements improves prediction beyond the operands themselves.
+Consider **25 × 40** and **37 × 42**. Their operands are similar in size, but the first calculation offers a shortcut. I tested whether encoding properties such as multiples of ten and carrying requirements improves prediction beyond the operands themselves.
 
 ![Adding arithmetic features reduced logistic regression loss by 6.32% during development and 2.04% on holdout. The corresponding reductions for boosting were 6.48% and 1.97%.](extreme-response-time-prediction/feature-gains.png)
 
